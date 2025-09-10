@@ -3,7 +3,6 @@ import { motion } from "framer-motion";
 import {
   Mail,
   Linkedin,
-  Phone,
   Download,
   ArrowRight,
   Briefcase,
@@ -189,12 +188,6 @@ export default function Portfolio() {
       href: "https://www.linkedin.com/in/dimasrendyf",
       icon: Linkedin,
       text: "linkedin.com/in/dimasrendyf",
-    },
-    {
-      label: "Phone",
-      href: "tel:+6282389372989",
-      icon: Phone,
-      text: "+62 823 8937 2989",
     },
   ];
 
